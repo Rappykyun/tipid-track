@@ -1,0 +1,8 @@
+.next
+node_modules
+pnpm-store
+.git
+.gitignore
+README.md
+backups
+data
